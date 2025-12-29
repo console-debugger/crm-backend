@@ -1,0 +1,10 @@
+{
+    "KEY_EMAIL_REQUIRED": "\"{property}\" key is required",
+    "MUST_BE_STRING": "\"{property}\" must be a string",
+    "MOBILE_REQUIRED": "Mobile number is required",
+    "MOBILE_INVALID": "Please enter a valid mobile number",
+    "OTP_LENGTH_INVALID": "OTP must be exactly 6 digits",
+    "OTP_INVALID": "Invalid OTP",
+    "EMAIL_INVALID": "Please enter valid email address",
+    "SHOULD_NOT_BE_EMPTY": "\"{property}\" should not be empty"
+}

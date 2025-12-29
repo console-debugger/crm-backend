@@ -1,0 +1,18 @@
+// Users Creation
+
+CREATE TABLE `dev_learning`.`users` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `name` VARCHAR(45) NOT NULL,
+  `username` VARCHAR(45) NOT NULL,
+  `gender` VARCHAR(10) NULL DEFAULT NULL,
+  `email` VARCHAR(45) NOT NULL,
+  `mobile` VARCHAR(45) NOT NULL,
+  `password` VARCHAR(45) NOT NULL,
+  `created_at` VARCHAR(45) NULL DEFAULT 'CURRENT_TIMESTAMP',
+  `updated_at` VARCHAR(45) NULL DEFAULT 'CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP',
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE,
+  UNIQUE INDEX `username_UNIQUE` (`username` ASC) VISIBLE,
+  UNIQUE INDEX `email_UNIQUE` (`email` ASC) VISIBLE,
+  UNIQUE INDEX `mobile_UNIQUE` (`mobile` ASC) VISIBLE);
+
