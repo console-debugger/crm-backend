@@ -22,6 +22,7 @@ export function throwHttpException(message: string, statusCode?: number) {
     const code = statusCode || HttpStatus.BAD_REQUEST
     throw new HttpException({
         success: false,
-        message
+        message,
+        timestamp: new Date().toISOString(),
     }, code)
 }

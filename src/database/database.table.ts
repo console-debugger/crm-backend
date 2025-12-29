@@ -1,5 +1,5 @@
 
 export const DB_TABLES = {
     USERS: 'users',
-    AUTH: 'auth',
+    EMAIL_OTP: 'email_otps'
 } as const

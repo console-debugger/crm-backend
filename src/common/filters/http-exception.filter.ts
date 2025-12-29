@@ -16,6 +16,7 @@ export class HttpExceptionFilter implements ExceptionFilter {
     response.status(status).json({
       success: false,
       message: res?.message ?? res,
+      timestamp: new Date().toISOString(),
     });
   }
 }

@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
-import { User } from './entities';
+import { UserEntity } from './entities';
 import { Repository } from 'typeorm';
 import { RegisterDto } from '../auth/dto';
 import { I18nService } from 'nestjs-i18n';
@@ -9,9 +9,9 @@ import { convertPasswordHash, throwHttpException } from 'src/common';
 @Injectable()
 export class UsersService {
     constructor(
-        @InjectRepository(User)
-        private readonly userRepo: Repository<User>,
-        private readonly i18n: I18nService
+        private readonly i18n: I18nService,
+        @InjectRepository(UserEntity)
+        private readonly userRepo: Repository<UserEntity>
     ) { }
 
     async createUser(userDto: RegisterDto) {
@@ -24,5 +24,15 @@ export class UsersService {
         })
 
         return this.userRepo.save(user)
+    }
+
+    async findByEmail(email: string): Promise<UserEntity | null> {
+        return this.userRepo.findOne({ where: { email } })
+    }
+
+    async ensureUserExists(email: string): Promise<UserEntity | null> {
+        const dataExist = await this.findByEmail(email)
+        if (dataExist) return dataExist
+        throw throwHttpException(this.i18n.t('locale.EMAIL_DOES_NOT_EXIST'))
     }
 }

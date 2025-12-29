@@ -19,7 +19,7 @@ export class MobileValidator implements ValidatorConstraintInterface {
 
 @ValidatorConstraint()
 export class EmailValidator implements ValidatorConstraintInterface {
-    validate(value: any,): boolean {
+    validate(value: any): boolean {
         if (value === undefined || value === null || value === '') return true
         else if (typeof value === "number") return true
         return REGEX.EMAIL.test(value)

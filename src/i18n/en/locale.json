@@ -3,5 +3,6 @@
     "USER_CREATED_SUCCESSFULLY": "User created sucessfully",
     "OTP_SENT_SUCCESSFULLY": "OTP sent successfully",
     "OTP_VERIFIED_SUCCESSFULLY": "OTP verified successfully",
-    "USER_ALREADY_EXIST": "User already exist"
+    "USER_ALREADY_EXIST": "User already exist",
+    "EMAIL_DOES_NOT_EXIST": "Email does not exist"
 }

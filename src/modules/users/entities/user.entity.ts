@@ -4,7 +4,7 @@ import { Column, CreateDateColumn, Entity, PrimaryGeneratedColumn, UpdateDateCol
 
 
 @Entity(DB_TABLES.USERS)
-export class User {
+export class UserEntity {
 
     @PrimaryGeneratedColumn()
     id: number

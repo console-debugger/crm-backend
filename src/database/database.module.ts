@@ -2,8 +2,6 @@ import { Module } from '@nestjs/common';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { AppConfigModule } from 'src/config';
 
-console.log("process.env.DB_HOST==>", process.env.DB_HOST)
-
 @Module({
     imports: [
         AppConfigModule,

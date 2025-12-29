@@ -1,5 +1,4 @@
-import { Type } from "class-transformer";
-import { IsDefined, IsNotEmpty, IsString, Length, Matches, ValidateIf } from "class-validator";
+import { IsDefined, IsNotEmpty, IsString, Length, Matches } from "class-validator";
 import { i18nValidationMessage } from "nestjs-i18n";
 import { IsValidEmail } from "src/common";
 
